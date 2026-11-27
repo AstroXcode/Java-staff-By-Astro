@@ -37,4 +37,4 @@ Requires Java 21 and Maven 3.9+:
 mvn clean package
 ```
 
-The compiled JAR is generated at `target/StaffMode-1.0.0.jar`.
+Made By Astro
