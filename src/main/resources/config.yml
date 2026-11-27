@@ -1,0 +1,104 @@
+# StaffMode Configuration - Maghreb SMP
+
+staff-mode:
+  gamemode: SURVIVAL
+  allow-flight: true
+  auto-vanish: true
+  prevent-item-pickup: true
+  prevent-inventory-modify: true
+  prevent-pvp-damage: true
+
+vanish:
+  see-other-staff: true
+
+random-teleport:
+  exclude-staff: true
+
+freeze:
+  show-title: true
+  reminder-interval-seconds: 5
+  block-commands: true
+  allowed-commands:
+    - /msg
+    - /r
+    - /reply
+    - /helpop
+
+tools:
+  random-teleport:
+    enabled: true
+    slot: 0
+    material: COMPASS
+    name: "&bRandom Teleport"
+    lore:
+      - "&7Right-click to teleport to a random player."
+  inspect-inventory:
+    enabled: true
+    slot: 1
+    material: BOOK
+    name: "&eInspect Inventory"
+    lore:
+      - "&7Right-click a player to inspect their inventory."
+  freeze-player:
+    enabled: true
+    slot: 2
+    material: PACKED_ICE
+    name: "&bFreeze Player"
+    lore:
+      - "&7Right-click a player to freeze or unfreeze them."
+  vanish-toggle:
+    enabled: true
+    slot: 7
+    vanished:
+      material: LIME_DYE
+      name: "&aVanish: &lON"
+    visible:
+      material: GRAY_DYE
+      name: "&cVanish: &lOFF"
+    lore:
+      - "&7Right-click to toggle vanish."
+  exit-staff:
+    enabled: true
+    slot: 8
+    material: RED_DYE
+    name: "&cExit Staff Mode"
+    lore:
+      - "&7Right-click to leave Staff Mode and restore your inventory."
+
+messages:
+  prefix: "&8[&bStaffMode&8] &r"
+  no-permission: "%prefix%&cYou do not have permission to do that."
+  player-only: "%prefix%&cOnly players can execute this command."
+  player-not-found: "%prefix%&cPlayer &e%player% &cis not online."
+  reload-success: "%prefix%&aConfiguration reloaded successfully."
+
+  staff:
+    enabled: "%prefix%&aStaff Mode enabled. Your inventory has been saved."
+    disabled: "%prefix%&eStaff Mode disabled. Your original inventory and state have been restored."
+
+  vanish:
+    enabled: "%prefix%&aYou are now vanished."
+    disabled: "%prefix%&eYou are no longer vanished."
+
+  random-teleport:
+    teleported: "%prefix%&bTeleported to &e%player%&b."
+    no-players: "%prefix%&cNo other online players to teleport to."
+
+  freeze:
+    usage: "%prefix%&cUsage: /freeze <player>"
+    cannot-freeze-self: "%prefix%&cYou cannot freeze yourself."
+    exempt: "%prefix%&cYou cannot freeze &e%player%&c."
+    staff-froze: "%prefix%&bYou froze &e%player%&b."
+    staff-unfroze: "%prefix%&aYou unfroze &e%player%&a."
+    target-frozen: "%prefix%&c&lYou have been frozen by a staff member! Do not log out."
+    target-unfrozen: "%prefix%&aYou have been unfrozen."
+    title: "&c&lFROZEN"
+    subtitle: "&7Do not log out. Follow staff instructions."
+    command-blocked: "%prefix%&cYou cannot use commands while frozen."
+    quit-while-frozen: "%prefix%&c&lALERT: &e%player% &clogged out while frozen!"
+
+  invsee:
+    usage: "%prefix%&cUsage: /invsee <player>"
+    cannot-inspect-self: "%prefix%&cYou cannot inspect your own inventory."
+    gui-title: "&8Inspecting: &b%player%"
+    target-offline: "%prefix%&cThe inspected player went offline."

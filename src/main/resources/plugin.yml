@@ -1,0 +1,42 @@
+name: StaffMode
+version: 1.0.0
+main: com.maghrebsmp.staffmode.StaffModePlugin
+api-version: '1.21'
+description: Staff Mode plugin for Maghreb SMP (Spigot/Paper 1.21.11)
+authors:
+  - MaghrebSMP
+
+commands:
+  staff:
+    description: Toggle Staff Mode or reload the plugin configuration.
+    usage: /staff [reload]
+  vanish:
+    description: Toggle invisibility from normal players.
+    usage: /vanish
+    aliases: [v]
+  freeze:
+    description: Freeze or unfreeze a player.
+    usage: /freeze <player>
+  invsee:
+    description: Inspect a player's inventory.
+    usage: /invsee <player>
+
+permissions:
+  staffmode.use:
+    description: Access Staff Mode.
+    default: op
+  staffmode.vanish:
+    description: Use vanish.
+    default: op
+  staffmode.freeze:
+    description: Freeze players.
+    default: op
+  staffmode.invsee:
+    description: Inspect player inventories.
+    default: op
+  staffmode.admin:
+    description: Reload plugin configuration.
+    default: op
+  staffmode.freeze.exempt:
+    description: Prevents being frozen by non-op staff.
+    default: op
